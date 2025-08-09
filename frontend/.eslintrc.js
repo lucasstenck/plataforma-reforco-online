@@ -1,0 +1,8 @@
+module.exports = {
+  extends: ['react-app'],
+  rules: {
+    // Desabilitar regras problemáticas
+    'react/jsx-uses-react': 'off',
+    'react/react-in-jsx-scope': 'off'
+  }
+}; 
